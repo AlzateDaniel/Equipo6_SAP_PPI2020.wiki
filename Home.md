@@ -2,7 +2,9 @@ Welcome to the Equipo6_SAP_PPI2020 wiki!
 
 # BEAUTY SERVICES
 
-![https://photos.google.com/direct/AF1QipN6exfgkEc_uuNrkfAMlwSENUpcOIw6FGYlgFk28sUF0m3im68U0v9tGDI0QCw_CQ/photo/AF1QipNWD7B4CXGR191kVN9_i_Sk9PboEMKjjmKk23Ul](https://photos.google.com/direct/AF1QipN6exfgkEc_uuNrkfAMlwSENUpcOIw6FGYlgFk28sUF0m3im68U0v9tGDI0QCw_CQ/photo/AF1QipNWD7B4CXGR191kVN9_i_Sk9PboEMKjjmKk23Ul)
+## Diagrama espina de pescado 
+
+[https://photos.google.com/direct/AF1QipN6exfgkEc_uuNrkfAMlwSENUpcOIw6FGYlgFk28sUF0m3im68U0v9tGDI0QCw_CQ/photo/AF1QipNWD7B4CXGR191kVN9_i_Sk9PboEMKjjmKk23Ul](https://photos.google.com/direct/AF1QipN6exfgkEc_uuNrkfAMlwSENUpcOIw6FGYlgFk28sUF0m3im68U0v9tGDI0QCw_CQ/photo/AF1QipNWD7B4CXGR191kVN9_i_Sk9PboEMKjjmKk23Ul)
 
 ## Declaración de la situación del problema
 
