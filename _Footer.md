@@ -1,1 +1,0 @@
-Todos los derechos de autor reservador 2020-2021
