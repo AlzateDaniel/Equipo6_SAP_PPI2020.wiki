@@ -13,8 +13,7 @@ Welcome to the Equipo6_SAP_PPI2020 wiki!
 
 ## Diagrama espina de pescado 
 
-[https://photos.google.com/direct/AF1QipN6exfgkEc_uuNrkfAMlwSENUpcOIw6FGYlgFk28sUF0m3im68U0v9tGDI0QCw_CQ/photo/AF1QipNWD7B4CXGR191kVN9_i_Sk9PboEMKjjmKk23Ul](https://photos.google.com/direct/AF1QipN6exfgkEc_uuNrkfAMlwSENUpcOIw6FGYlgFk28sUF0m3im68U0v9tGDI0QCw_CQ/photo/AF1QipNWD7B4CXGR191kVN9_i_Sk9PboEMKjjmKk23Ul)
-
+https://lh6.googleusercontent.com/ATpdC8mTFw4TjBZG_C7chbDHdqhJSJ6lFvBrFjCC6ohpGx9U5G4CE0EamTCrgwC3zAKlwOAFtdh2H2dkZNfMKd3t5AHh2KUytFhY8cvIr9_e5-BzR5xgTUaspDw6ujhJpvtxsvxj?fbclid=IwAR3_kh9tQkLwmlRZrgOX_63KvFqnTKSQCYrsy73EdbrI5PToZAdLZvebw8A
 ## Declaración de la situación del problema
 
 El poco uso de  capacidad instalada en el ámbito de la belleza en el territorio, solamente el uso de ella llega a la mitad o menos, dejando a emprendedores a puertas de nuevas formas de trabajos como el Domicilio o citas virtuales, esto último causado en  los últimos meses por la cuarentena instala por el covid-19, por lo tanto estos trabajadores como lo son Barberos, Peluqueras/os, Entrenadores personales y otros, se han tenido que transformar y modificar su modo de trabajo, esto puede concluir en la poca demanda, acceso y información acerca de estas nuevas formas de emprendimiento; que puede llevar a que las personas que los necesitan no conozcan o no lleguen a ellos de una forma directa.
