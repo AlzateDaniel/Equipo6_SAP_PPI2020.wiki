@@ -22,27 +22,22 @@ nuestra solución es hacer un modelo de canal de comunicación entre el cliente 
 
 ## Vision e Identificación de los interesados 
 
+Personas que utilizaran el  sistema 
+. Usuarios 
+. Administradores del sistema 
+Personas interesadas en el sistemas 
+. Emprendedores 
+. Comerciantes de productos de belleza
+. Competencia 
+Entidades 
+. Negocios (pequeño y mediano tamaño)
 
-VISIÓN:
+## Visión del producto
+
+
 Es un servicio para un público de San antonio de prado y sus alrededores que tiene problemas de sedentarismo por la cuarentena se llama beauty services y es una plataforma móvil que permite buscar y solicitar un servicio de belleza que llegue a tu casa como, peluqueros, entrenador personal, guías de salud que te den información como cuidarte a diferencia de tener que ir personalmente a solicitar estos servicios, nuestro producto le ahorra tiempo y brinda comodidad para no salir.
 
+## Validación 5 usuarios
 
-Interesados
-Necesidades
-Características del producto
-Beneficios
-·         Emprendedores en el ámbito de la belleza 
-·         Empresas de bellezas 
-·         Usuarios:
-        Adultos, mujeres y jóvenes 
-·         Tener un adecuado peinado o motilado
-·         Estar en salud y bienestar
-·         Tener los adecuados implementos de belleza
-·         Brindar una plataforma móvil en el cuidado físico y de belleza sin tener que salir de su establecimiento o dicho hogar
-·         Brinda la oportunidad de tener lo que necesita en el momento y sin tener que arriesgar la vida en la calle
-·         Brinda la oportunidad a los emprendedores del ámbito de la belleza de dar a conocer su negocio y servicios 
-·         No tiene que pagar ningún domicilio es totalmente gratis
-·         Puede tener un buen uso de nuestro producto es totalmente fácil para su bolsillo
-·         Con el sistema de barbería solo sería un costo alrededor de 10 mil pesos
 
 
