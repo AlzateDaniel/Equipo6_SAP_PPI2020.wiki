@@ -22,7 +22,7 @@ nuestra solución es hacer un modelo de canal de comunicación entre el cliente 
 
 ## Vision e Identificación de los interesados 
 
-![https://ibb.co/25Y9y9J](https://ibb.co/25Y9y9J)
+![https://ibb.co/25Y9y9J]
 
 
 ## Validación 5 usuarios
