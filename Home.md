@@ -28,11 +28,11 @@ nuestra solución es hacer un modelo de canal de comunicación entre el cliente 
 
 ### Trabajador
 
-https://i.ibb.co/c6ymQTF/trabajador.png
+![](https://i.ibb.co/c6ymQTF/trabajador.png)
 
 ### Usuario
 
-https://i.ibb.co/vV50QXG/usuario.png
+![](https://i.ibb.co/vV50QXG/usuario.png)
 
 ## Validación 5 usuarios
 
