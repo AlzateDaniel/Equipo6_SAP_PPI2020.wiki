@@ -22,20 +22,8 @@ nuestra solución es hacer un modelo de canal de comunicación entre el cliente 
 
 ## Vision e Identificación de los interesados 
 
-Personas que utilizaran el  sistema 
-. Usuarios 
-. Administradores del sistema 
-Personas interesadas en el sistemas 
-. Emprendedores 
-. Comerciantes de productos de belleza
-. Competencia 
-Entidades 
-. Negocios (pequeño y mediano tamaño)
+![](https://ibb.co/25Y9y9J)
 
-## Visión del producto
-
-
-Es un servicio para un público de San antonio de prado y sus alrededores que tiene problemas de sedentarismo por la cuarentena se llama beauty services y es una plataforma móvil que permite buscar y solicitar un servicio de belleza que llegue a tu casa como, peluqueros, entrenador personal, guías de salud que te den información como cuidarte a diferencia de tener que ir personalmente a solicitar estos servicios, nuestro producto le ahorra tiempo y brinda comodidad para no salir.
 
 ## Validación 5 usuarios
 
