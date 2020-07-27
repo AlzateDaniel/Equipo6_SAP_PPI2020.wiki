@@ -9,6 +9,7 @@ Es una aplicación para dispositivos móviles que ofrece un servicio de belleza 
 * Yhonatan Calle Ochoa
 * Juan Pablo Lopez 
 * Daniel Alzate Medina
+* Luis Restrepo Zapata 
 
 ## Diagrama espina de pescado
 
