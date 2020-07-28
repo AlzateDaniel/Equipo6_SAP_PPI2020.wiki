@@ -38,6 +38,10 @@
 
 ![](https://i.ibb.co/gP6yjFh/3.png)
 
+## Prototipo baja fidelidad 
+
+https://marvelapp.com/prototype/2480a44g/screen/70834902?fbclid=IwAR0O9HWAC38EdI7-RXJEK3drwGuGphSYtt3-oGom9NxV3hyBQk_JGvBTGrc
+
 ## Validación 5 usuarios 
 
 ![](https://i.ibb.co/KqQPhQh/validacion.png)
