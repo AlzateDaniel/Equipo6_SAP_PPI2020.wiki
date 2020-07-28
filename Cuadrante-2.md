@@ -41,6 +41,7 @@
 ## Prototipo baja fidelidad 
 
 https://marvelapp.com/prototype/2480a44g/screen/70834902?fbclid=IwAR0O9HWAC38EdI7-RXJEK3drwGuGphSYtt3-oGom9NxV3hyBQk_JGvBTGrc
+![](https://i.ibb.co/BVwwfdc/Beauty-Services.png)
 
 ## Validación 5 usuarios 
 
