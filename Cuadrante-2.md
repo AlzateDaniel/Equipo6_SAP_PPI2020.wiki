@@ -13,9 +13,12 @@
 * Como usuario de una cuenta Necesito ingresar  e interactuar en la app
 Para obtener un servicio.
 
-* Como cliente de una cuenta Necesito una lista de servicios Para obtener el servicio que deseo y necesito.
+*-cuando se haga click en los servicios  se puede ver las personas que están prestando los servicios
+ -en los perfiles de los prestadores de servicio estará mostrando también quien está en  trabajo o quien puede prestar su servicio 
 
-* Como cliente Necesito consultar la información de tal servicio para conocer quien me va atender
+* -al mirar el perfil de un solicitador se puede ver todo los requisitos que debe tener para que el prestador pueda saber quien o quien prestará su servicio 
+-el usuario tiene su respectivo opción de inspeccionar el perfil del trabajador para así asegurarse de un mejor trabajo  
+
 
 * Como trabajador Necesito la información de los posibles clientes Para dar mis servicios.
  
