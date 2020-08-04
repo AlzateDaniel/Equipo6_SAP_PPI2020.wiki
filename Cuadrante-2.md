@@ -1,25 +1,21 @@
 # Beauty Services
 
-## Historias de usuario 
+## Historias de usuario y criterios de aceptacion
 
-1. Como usuario quiero registrarme para ingresar e interactuar con los servicios
-2. Como cliente deseo ver la lista de servicios para ver su disponibilidad
-3. Como cliente quiero consultar un servicio para ver la información de tal servicio y quien me va atender
-4. Como trabajador deseo ver la información de mi cliente para saber a quién voy a dar mi servicio
-5. Como trabajador quiero estar en contacto con mi cliente para especificar lugar,fecha y hora  en que se va prestar el servicio 
+1. 
+![](https://i.ibb.co/7Xr0grK/1.png)
 
-## Criterios de aceptación
+2. 
+![](https://i.ibb.co/fSpkQ67/2.png)
 
-* Como usuario de una cuenta Necesito ingresar  e interactuar en la app
-Para obtener un servicio.
+3.
+![](https://i.ibb.co/80JdnrT/3.png)
 
-* Como cliente de una cuenta Necesito una lista de servicios Para obtener el servicio que deseo y necesito.
+4.
+![](https://i.ibb.co/xjYGpn9/4.png)
 
-* Como cliente Necesito consultar la información de un servicio Para un servicio de gran calidad 
-
-* Como trabajador Necesito la información de los posibles clientes Para dar mis servicios.
- 
-* Como trabajador necesito estar en contacto con mis clientes por algún problema que surja para evitar inconvenientes 
+5.
+![](https://i.ibb.co/bRfRxdQ/5.png)
 
 ## Mapa de historias de usuarios
 
