@@ -1,21 +1,17 @@
 # Beauty Services
 
-## Historias de usuario y criterios de aceptacion
+## Historias de usuario y criterios de aceptación
 
-1. 
-![](https://i.ibb.co/7Xr0grK/1.png)
+* ![](https://i.ibb.co/7Xr0grK/1.png)
 
-2. 
-![](https://i.ibb.co/fSpkQ67/2.png)
+* ![](https://i.ibb.co/fSpkQ67/2.png)
 
-3.
-![](https://i.ibb.co/80JdnrT/3.png)
+* ![](https://i.ibb.co/80JdnrT/3.png)
 
-4.
-![](https://i.ibb.co/xjYGpn9/4.png)
+* ![](https://i.ibb.co/xjYGpn9/4.png)
 
-5.
-![](https://i.ibb.co/bRfRxdQ/5.png)
+* ![](https://i.ibb.co/bRfRxdQ/5.png)
+
 
 ## Mapa de historias de usuarios
 
