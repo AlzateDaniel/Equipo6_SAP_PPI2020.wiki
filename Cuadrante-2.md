@@ -2,15 +2,20 @@
 
 ## Historias de usuario y criterios de aceptación
 
-* ![](https://i.ibb.co/7Xr0grK/1.png)
+* 
+![](https://i.ibb.co/7Xr0grK/1.png)
 
-* ![](https://i.ibb.co/fSpkQ67/2.png)
+* 
+![](https://i.ibb.co/fSpkQ67/2.png)
 
-* ![](https://i.ibb.co/80JdnrT/3.png)
+* 
+![](https://i.ibb.co/80JdnrT/3.png)
 
-* ![](https://i.ibb.co/xjYGpn9/4.png)
+* 
+![](https://i.ibb.co/xjYGpn9/4.png)
 
-* ![](https://i.ibb.co/bRfRxdQ/5.png)
+* 
+![](https://i.ibb.co/bRfRxdQ/5.png)
 
 
 ## Mapa de historias de usuarios
