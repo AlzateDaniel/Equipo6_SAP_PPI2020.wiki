@@ -25,6 +25,9 @@
 ## Prototipo baja fidelidad 
 
 https://marvelapp.com/prototype/2480a44g/screen/70834902?fbclid=IwAR0O9HWAC38EdI7-RXJEK3drwGuGphSYtt3-oGom9NxV3hyBQk_JGvBTGrc
-![](https://i.ibb.co/BVwwfdc/Beauty-Services.png)
+
+## Prototipo alta fidelidad
+
+https://www.figma.com/proto/zUkU7kLsADJv0VsG42qJyU/BeautyServices?node-id=0%3A1&scaling=scale-down
 
 
